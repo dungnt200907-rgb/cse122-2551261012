@@ -1,0 +1,96 @@
+/* Màu dùng chung của bài */
+:root {
+    --mau-do: #C8102E;
+    --mau-hong-nhat: #FBE3E8;
+    --mau-trang: #FFFFFF;
+    --mau-vach: #DDDDDD;
+}
+
+body {
+    margin: 0;
+    padding: 24px 12px;
+    background-color: #F2F2F2;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Khung trang */
+.khung-km {
+    max-width: 860px;
+    margin: 0 auto;
+    background-color: var(--mau-trang);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Dải tiêu đề chính */
+header {
+    background-color: var(--mau-do);
+    color: var(--mau-trang);
+    padding: 14px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+/* Dải tiêu đề phụ */
+.dai-phu {
+    background-color: var(--mau-hong-nhat);
+    color: var(--mau-do);
+    font-weight: 700;
+    padding: 7px;
+    text-align: center;
+}
+
+/* Phần thân: 2 cột, giữa là vạch ngăn dọc */
+.than-km {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 24px;
+    padding: 24px;
+}
+
+.vach-ngan {
+    background-color: var(--mau-vach);
+}
+
+/* Ảnh sản phẩm nổi góc phải cột trái */
+.anh-san-pham {
+    float: right;
+    margin: 0 0 10px 12px;
+}
+
+/* Tiêu đề mục có ô vuông phía trước */
+h2 {
+    margin: 0 0 6px;
+    font-size: 15px;
+    color: var(--mau-do);
+}
+
+h2::before {
+    content: "\25A1  ";
+}
+
+ul {
+    margin: 0 0 16px;
+    padding-left: 20px;
+}
+
+/* Màn hình nhỏ: xếp 1 cột, vạch ngăn thành đường ngang */
+@media (max-width: 600px) {
+    .than-km {
+        grid-template-columns: 1fr;
+    }
+
+    .vach-ngan {
+        height: 1px;
+    }
+
+    .anh-san-pham {
+        width: 140px;
+        height: auto;
+    }
+}
