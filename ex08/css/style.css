@@ -1,0 +1,151 @@
+:root {
+  --mau-xanh: #1668C1;
+  --mau-nen-trang: #EEF3F9;
+  --mau-menu: #F5F8FC;
+  --mau-vien: #E3E8EF;
+  --mau-chu: #222222;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--mau-nen-trang);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: var(--mau-chu);
+}
+
+.trang {
+  max-width: 980px;
+  margin: 20px auto;
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.dau-trang {
+  padding: 14px 20px;
+  border-bottom: 3px solid var(--mau-xanh);
+}
+
+.dau-trang h1 {
+  margin: 0;
+  font-size: 26px;
+  color: var(--mau-xanh);
+}
+
+.bo-cuc {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+}
+
+.menu-doc {
+  padding: 16px;
+  background-color: var(--mau-menu);
+  border-right: 1px solid var(--mau-vien);
+}
+
+.nhan-menu {
+  margin: 0 0 8px;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #777777;
+}
+
+.menu-doc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu-doc li {
+  margin-bottom: 6px;
+}
+
+.menu-doc a {
+  color: var(--mau-xanh);
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.menu-doc a:hover {
+  text-decoration: underline;
+}
+
+.noi-dung {
+  padding: 16px 20px;
+}
+
+.chuyen-muc {
+  margin-bottom: 24px;
+}
+
+.chuyen-muc h2 {
+  margin: 0 0 12px;
+  padding: 6px 10px;
+  background-color: var(--mau-xanh);
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: normal;
+  border-radius: 3px;
+}
+
+.bai-viet {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--mau-vien);
+}
+
+.tom-tat h3 {
+  margin: 0 0 6px;
+  font-size: 14px;
+}
+
+.tom-tat h3 a {
+  color: var(--mau-xanh);
+  text-decoration: none;
+}
+
+.tom-tat p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.bai-viet img {
+  flex-shrink: 0;
+  width: 140px;
+  height: auto;
+  border-radius: 6px;
+}
+
+.trong {
+  color: #777777;
+  font-style: italic;
+}
+
+.ve-dau {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--mau-xanh);
+}
+
+@media (max-width: 600px) {
+  .bo-cuc {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-doc {
+    border-right: none;
+    border-bottom: 1px solid var(--mau-vien);
+  }
+
+  .bai-viet img {
+    width: 100px;
+  }
+}
