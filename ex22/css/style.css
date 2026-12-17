@@ -132,3 +132,21 @@ code {
   text-align: center;
   opacity: 0.7;
 }
+
+/* 7. Màn hình nhỏ */
+@media (max-width: 480px) {
+  .thanh-dau h1 {
+    font-size: 19px;
+  }
+}
+
+/* 8. Người dùng tắt chuyển động thì bỏ transition */
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .the,
+  .the h2,
+  .cong-gat,
+  .cong-gat .cham {
+    transition: none;
+  }
+}
