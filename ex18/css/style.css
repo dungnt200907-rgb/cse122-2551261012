@@ -102,3 +102,14 @@ h1 span {
     columns: 1;
   }
 }
+
+/* Dark mode theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --mau-cam: #ff8a3d;
+    --mau-xanh: #7bc47f;
+    --mau-nen-hop: #1d2a1f;
+    --mau-nen-trang: #161616;
+    --mau-chu: #e8e8e8;
+  }
+}
