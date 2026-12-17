@@ -56,3 +56,108 @@ body {
   font-weight: bold;
   color: #ffffff;
 }
+
+/* 4. Vùng menu dọc: rộng 200px, nền chuyển sắc đỏ */
+.menu {
+  grid-area: menu;
+  background: linear-gradient(to bottom, var(--red), var(--red-dark));
+}
+
+.menu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  display: block;
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 14px;
+  color: #ffffff;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.menu a:hover,
+.menu a:focus-visible,
+.menu a[aria-current="page"] {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.menu a:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: -2px;
+}
+
+/* 5. Vùng nội dung chính */
+.content {
+  grid-area: main;
+  padding: 20px 24px;
+}
+
+.content h1 {
+  margin: 0 0 16px;
+  font-size: 26px;
+  color: var(--red);
+}
+
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 28px;
+  margin: 0 0 20px;
+  padding: 12px 36px;
+  border-radius: 6px;
+  background: var(--topics-bg);
+  color: #222222;
+}
+
+.card {
+  padding: 20px;
+  border: 1px solid var(--card-border);
+  border-radius: 6px;
+  background: var(--card-bg);
+}
+
+.card h2 {
+  margin: 0 0 14px;
+  font-size: 15px;
+  font-weight: normal;
+}
+
+.card-center {
+  margin: 0;
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* 6. Vùng quảng cáo */
+.ads {
+  grid-area: qc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 12px;
+}
+
+.ads img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* 7. Chân trang (ngoài lưới 4 vùng) */
+.footer {
+  padding: 12px;
+  font-size: 13px;
+  text-align: center;
+  color: #ffffff;
+  background: var(--red-dark);
+}
+
+.footer p {
+  margin: 0;
+}
