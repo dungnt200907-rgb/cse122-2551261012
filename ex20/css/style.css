@@ -112,3 +112,34 @@ body {
   font-size: 14px;
   color: var(--muted);
 }
+
+/* 5. 13 hiệu ứng – lớp được JS gắn vào ảnh */
+.fx-gray        { filter: grayscale(1); }
+.fx-xray        { filter: grayscale(1) invert(1); }
+.fx-invert      { filter: invert(1); }
+.fx-fliph       { transform: scaleX(-1); }
+.fx-flipv       { transform: scaleY(-1); }
+.fx-glow        { filter: drop-shadow(0 0 10px #ffd54f) drop-shadow(0 0 18px #ffb300); }
+.fx-shadow      { filter: drop-shadow(5px 5px 4px rgba(0, 0, 0, 0.7)); }
+.fx-bold-shadow { filter: drop-shadow(10px 10px 0 #000000); }
+.fx-dropshadow  { filter: drop-shadow(8px 8px 12px rgba(255, 255, 255, 0.35)); }
+.fx-blur        { filter: blur(4px); }
+.fx-wave        { filter: url(#song); }
+.fx-mask {
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 45%, transparent 72%);
+  mask-image: radial-gradient(ellipse at center, #000 45%, transparent 72%);
+}
+.fx-alpha       { filter: opacity(0.35); }
+
+/* SVG chỉ chứa định nghĩa bộ lọc, không chiếm chỗ */
+.svg-defs {
+  position: absolute;
+}
+
+/* 6. Chân trang */
+.page-footer {
+  margin-top: 32px;
+  font-size: 13px;
+  text-align: center;
+  color: var(--muted);
+}
