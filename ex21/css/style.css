@@ -161,3 +161,40 @@ body {
 .footer p {
   margin: 0;
 }
+
+/* 8. Thiết bị di động: gộp về 1 cột */
+@media (max-width: 768px) {
+  .portal {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .site-title {
+    font-size: 18px;
+  }
+
+  .ads {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+/* 9. Dark mode theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #16181d;
+    --text: #e6e6e6;
+    --card-bg: #1f2228;
+    --card-border: #343842;
+    --muted: #a0a0a0;
+  }
+
+  .content h1 {
+    color: #ff6f6f;
+  }
+}
