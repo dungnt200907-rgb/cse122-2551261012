@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Phòng thí nghiệm 13 hiệu ứng ảnh bằng CSS3 Filter, Transform và SVG Filter.">
+  <meta name="author" content="Nguyễn Tiến Dũng">
+  <title>Phòng thí nghiệm hiệu ứng ảnh – CSS3 &amp; SVG Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="lab">
+    <h1 class="visually-hidden">Phòng thí nghiệm hiệu ứng ảnh với CSS3 và SVG Filter</h1>
+
+    <!-- Khung trưng bày ảnh ở giữa -->
+    <figure class="khung-anh">
+      <img id="lab-image" class="fx-gray" src="images/hoahong.gif" alt="Hoa hồng" width="360" height="270">
+      <figcaption class="special-text">Special For You</figcaption>
+    </figure>
+
+    <!-- Thanh điều khiển 13 nút hiệu ứng -->
+    <div class="thanh-nut" role="group" aria-label="Chọn hiệu ứng ảnh">
+      <button type="button" data-effect="gray" aria-pressed="true">Gray</button>
+      <button type="button" data-effect="xray" aria-pressed="false">Xray</button>
+      <button type="button" data-effect="invert" aria-pressed="false">Invert</button>
+      <button type="button" data-effect="fliph" aria-pressed="false">FlipH</button>
+      <button type="button" data-effect="flipv" aria-pressed="false">FlipV</button>
+      <button type="button" data-effect="glow" aria-pressed="false">Glow</button>
+      <button type="button" data-effect="shadow" aria-pressed="false">Shadow</button>
+      <button type="button" data-effect="bold-shadow" aria-pressed="false">Bold Shadow</button>
+      <button type="button" data-effect="dropshadow" aria-pressed="false">DropShadow</button>
+      <button type="button" data-effect="blur" aria-pressed="false">Blur</button>
+      <button type="button" data-effect="wave" aria-pressed="false">Wave</button>
+      <button type="button" data-effect="mask" aria-pressed="false">Mask</button>
+      <button type="button" data-effect="alpha" aria-pressed="false">Alpha</button>
+    </div>
+
+    <p class="status" aria-live="polite">Hiệu ứng đang dùng: <span id="effect-name">Gray</span></p>
+  </main>
+  <footer class="page-footer">
+    <p>Bài 20 – CSE122 · Nguyễn Tiến Dũng (2551261012)</p>
+  </footer>
+</body>
+</html>
