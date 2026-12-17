@@ -1,0 +1,11 @@
+{
+  "name": "cse122-2551261012",
+  "version": "1.0.0",
+  "description": "Bài tập môn CSE122 – Phát triển ứng dụng Web cơ bản (HTML5, CSS3, JavaScript)",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve ."
+  },
+  "author": "Nguyễn Tiến Dũng <dungnt200907-rgb@users.noreply.github.com>",
+  "license": "MIT"
+}
