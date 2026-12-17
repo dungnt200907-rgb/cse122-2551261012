@@ -7,3 +7,11 @@ Thumbs.db
 
 # File biên dịch thử
 *.exe
+
+# Node / công cụ
+node_modules/
+npm-debug.log*
+
+# Tệp tạm
+*.log
+*.tmp
