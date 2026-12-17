@@ -143,3 +143,27 @@ body {
   text-align: center;
   color: var(--muted);
 }
+
+/* 7. Responsive */
+@media (max-width: 600px) {
+  .khung-anh {
+    padding: 16px;
+  }
+
+  .special-text {
+    font-size: 22px;
+  }
+
+  .thanh-nut button {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+}
+
+/* 8. Tôn trọng người dùng tắt chuyển động */
+@media (prefers-reduced-motion: reduce) {
+  .khung-anh img,
+  .thanh-nut button {
+    transition: none;
+  }
+}
