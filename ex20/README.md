@@ -36,7 +36,7 @@ ex20/
 
 ## Demo
 
-![Giao diện ex20](../screenshots/ex20.png)
+![Giao diện ex20](screenshot.png)
 
 ## Author
 
