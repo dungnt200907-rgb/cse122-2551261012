@@ -38,6 +38,15 @@
 
     <p class="status" aria-live="polite">Hiệu ứng đang dùng: <span id="effect-name">Gray</span></p>
   </main>
+
+  <!-- Bộ lọc SVG tạo hiệu ứng gợn sóng (Wave) -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <filter id="song">
+      <feTurbulence type="turbulence" baseFrequency="0.02 0.06" numOctaves="2" seed="3" result="turbulence"/>
+      <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="18" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
   <footer class="page-footer">
     <p>Bài 20 – CSE122 · Nguyễn Tiến Dũng (2551261012)</p>
   </footer>
