@@ -47,3 +47,47 @@ body {
   border-radius: 8px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
 }
+
+/* 4. Tiêu đề vàng đồng 28px, bóng đổ kép nổi khối */
+.destination-title {
+  margin: 0 0 16px;
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--gold);
+  text-shadow:
+    1px 1px 0 var(--gold-dark),
+    3px 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* 5. Khung nội dung: viền nét đứt cam, bo góc 8px */
+.destination-content {
+  padding: 16px 22px;
+  border: 2px dashed var(--orange);
+  border-radius: 8px;
+}
+
+.destination-content p {
+  margin: 0 0 12px;
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.destination-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* 6. Tô nổi bật từ khóa địa danh */
+.place {
+  color: var(--highlight);
+  font-weight: bold;
+}
+
+/* 7. Chân trang */
+.page-footer {
+  max-width: 960px;
+  margin: 32px auto 0;
+  font-size: 13px;
+  text-align: center;
+  color: var(--muted);
+}
