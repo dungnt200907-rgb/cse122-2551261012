@@ -1,0 +1,49 @@
+/* ===== Bài 19: Mũi Né – Huyền bí và quyến rũ ===== */
+
+/* 1. Biến màu (đổi giá trị trong dark mode ở cuối tệp) */
+:root {
+  --gold: #C9A227;          /* tiêu đề vàng đồng (theo đề) */
+  --gold-dark: #7a5f0e;     /* lớp bóng thứ nhất của tiêu đề */
+  --orange: #E07B00;        /* viền nét đứt (theo đề) */
+  --highlight: #C62828;     /* tô nổi bật từ khóa địa danh */
+  --text: #222222;
+  --bg: #ffffff;
+  --muted: #666666;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* 2. Bố cục 2 cột: ảnh trái 300px – chữ phải 1fr */
+.destination {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 28px;
+  align-items: start;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* 3. Cột trái: ảnh bo góc 8px, có bóng đổ */
+.destination-photo {
+  margin: 0;
+}
+
+.destination-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
