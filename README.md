@@ -26,6 +26,7 @@ Mỗi bài là một dự án tĩnh độc lập nằm trong thư mục `exNN/`,
 | 21 | [ex21](ex21/) | Cổng thông tin 4 vùng bằng CSS Grid Areas |
 | 22 | [ex22](ex22/) | Giao diện Sáng / Tối với CSS Variables & JS |
 | 23 | [ex23](ex23/) | Thư viện ảnh Hover Zoom |
+| 24 | [ex24](ex24/) | Bảng giá 3 gói (Pricing Table) |
 
 ## Project structure
 
@@ -36,8 +37,8 @@ cse122-2551261012/
 │   ├── css/style.css
 │   ├── js/script.js      (bài có JavaScript)
 │   ├── images/
+│   ├── screenshot.png    ảnh demo của bài
 │   └── README.md
-├── screenshots/          ảnh demo của từng bài
 ├── package.json
 └── README.md
 ```
@@ -59,7 +60,7 @@ cse122-2551261012/
 
 ## Demo
 
-![Bài 20 – Phòng thí nghiệm hiệu ứng ảnh](screenshots/ex20.png)
+![Bài 24 – Bảng giá khoá học](ex24/screenshot.png)
 
 ## Author
 
