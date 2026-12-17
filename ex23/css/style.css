@@ -66,3 +66,35 @@ body {
   object-fit: cover;
   transition: transform 0.5s ease;
 }
+
+/* 4. Phóng to ảnh mượt khi rê chuột (và khi dùng phím Tab) */
+.o-anh:hover img,
+.o-anh:focus-visible img {
+  transform: scale(1.12);
+}
+
+.o-anh:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
+
+/* 5. Lớp phủ tên địa danh ở đáy ảnh: gradient trong suốt → tối */
+.lop-phu {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 28px 12px 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+  background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.75));
+}
+
+/* 6. Chân trang */
+.page-footer {
+  margin-top: 28px;
+  font-size: 13px;
+  text-align: center;
+  color: var(--muted);
+}
