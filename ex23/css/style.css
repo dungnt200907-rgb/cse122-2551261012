@@ -98,3 +98,40 @@ body {
   text-align: center;
   color: var(--muted);
 }
+
+/* 7. Responsive: 2 cột trên máy tính bảng, 1 cột trên điện thoại */
+@media (max-width: 800px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .o-anh img {
+    height: 200px;
+  }
+}
+
+/* 8. Dark mode theo cài đặt hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #111418;
+    --text: #e5e7eb;
+    --muted: #9ca3af;
+  }
+
+  .o-anh {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+  }
+}
+
+/* 9. Người dùng tắt chuyển động thì không phóng to */
+@media (prefers-reduced-motion: reduce) {
+  .o-anh img {
+    transition: none;
+  }
+}
