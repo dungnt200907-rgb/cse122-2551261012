@@ -33,3 +33,102 @@ body {
   background: var(--nen);
   transition: background-color 0.4s ease, color 0.4s ease;
 }
+
+/* 4. Thanh đầu trang: tiêu đề trái – nút gạt phải */
+.thanh-dau {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px 16px;
+}
+
+.thanh-dau h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+/* 5. Nút gạt hình viên thuốc 64px × 32px */
+.cong-gat {
+  position: relative;
+  width: 64px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: #cbd5e1;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cong-gat .cham {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+/* Khi bật: nền xanh, chấm tròn trượt sang phải */
+.cong-gat[aria-checked="true"] {
+  background: var(--nhan);
+}
+
+.cong-gat[aria-checked="true"] .cham {
+  transform: translateX(32px);
+}
+
+.cong-gat:focus-visible {
+  outline: 3px solid var(--nhan);
+  outline-offset: 3px;
+}
+
+/* 6. Các thẻ nội dung */
+.noi-dung {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 16px 16px;
+}
+
+.the {
+  margin-bottom: 14px;
+  padding: 14px 16px;
+  border: 1px solid var(--vien);
+  border-radius: 8px;
+  background: var(--the);
+  transition: background-color 0.4s ease, border-color 0.4s ease;
+}
+
+.the h2 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  color: var(--nhan);
+  transition: color 0.4s ease;
+}
+
+.the p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+code {
+  font-family: Consolas, "Courier New", monospace;
+}
+
+.trang-thai {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.chan-trang {
+  padding: 12px 16px 24px;
+  font-size: 13px;
+  text-align: center;
+  opacity: 0.7;
+}
