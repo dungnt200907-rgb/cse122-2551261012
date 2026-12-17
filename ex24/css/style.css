@@ -137,3 +137,31 @@ body {
   outline: 3px solid var(--primary);
   outline-offset: 2px;
 }
+
+/* 4. Gói nổi bật ở giữa: viền chàm, nhấc cao, bóng chàm */
+.plan.hot {
+  border: 2px solid var(--primary);
+  transform: translateY(-10px);
+  box-shadow: 0 14px 32px var(--primary-shadow);
+}
+
+.plan.hot:hover {
+  transform: translateY(-14px);
+}
+
+.btn-primary {
+  color: #ffffff;
+  background: var(--primary);
+}
+
+.btn-primary:hover {
+  background: #4338ca;
+}
+
+/* 5. Chân trang */
+.page-footer {
+  margin-top: 36px;
+  font-size: 13px;
+  text-align: center;
+  color: var(--muted);
+}
