@@ -1,0 +1,114 @@
+/* ===== Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter ===== */
+
+/* 1. Biến màu */
+:root {
+  color-scheme: dark;       /* giao diện bài này là nền tối theo đề */
+  --page-bg: #0d1117;
+  --frame-bg: #1c2226;      /* nền khung ảnh (theo đề) */
+  --btn-bg: #21262d;
+  --btn-border: #30363d;
+  --btn-text: #c9d1d9;
+  --active: #0d6efd;        /* nút đang chọn sáng màu xanh (theo đề) */
+  --muted: #8b949e;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--btn-text);
+  background: var(--page-bg);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.lab {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* 2. Khung trưng bày ảnh ở giữa */
+.khung-anh {
+  display: inline-block;
+  margin: 0 0 24px;
+  padding: 20px 32px;
+  border-radius: 12px;
+  background: var(--frame-bg);
+  overflow: hidden;
+}
+
+.khung-anh img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  transition: filter 0.4s ease, transform 0.4s ease, opacity 0.4s ease;
+}
+
+/* 3. Chữ ánh kim: gradient vàng cắt theo hình chữ */
+.special-text {
+  margin-top: 12px;
+  font-size: 28px;
+  font-style: italic;
+  background: linear-gradient(90deg, #b8860b, #ffd700, #fff3b0, #ffd700, #b8860b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* 4. Thanh 13 nút hiệu ứng */
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.thanh-nut button {
+  padding: 7px 12px;
+  border: 1px solid var(--btn-border);
+  border-radius: 6px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--btn-text);
+  background: var(--btn-bg);
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.thanh-nut button:hover {
+  border-color: var(--muted);
+}
+
+.thanh-nut button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+/* Nút đang chọn sáng màu xanh */
+.thanh-nut button[aria-pressed="true"] {
+  color: #ffffff;
+  border-color: var(--active);
+  background: var(--active);
+}
+
+.status {
+  margin-top: 16px;
+  font-size: 14px;
+  color: var(--muted);
+}
