@@ -55,3 +55,85 @@ body {
   gap: 20px;
   align-items: stretch;
 }
+
+/* 3. Thẻ gói: Flexbox dọc để nút luôn nằm ở đáy */
+.plan {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 22px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  text-align: center;
+  background: var(--card-bg);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.plan:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+}
+
+.badge {
+  margin: 0 0 10px;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--primary);
+  background: var(--badge-bg);
+}
+
+.plan-name {
+  margin: 0;
+  font-size: 20px;
+}
+
+.price {
+  margin: 6px 0 16px;
+}
+
+.amount {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.unit {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Danh sách quyền lợi chiếm phần còn lại → đẩy nút xuống đáy */
+.features {
+  flex: 1;
+  width: 100%;
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 11px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  color: var(--text);
+  background: var(--btn-bg);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: #e3e5ee;
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
