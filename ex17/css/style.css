@@ -1,0 +1,100 @@
+/* === Bài 17: Form Validation === */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff7ed;
+  font-family: Arial, sans-serif;
+}
+
+.the-dk {
+  width: 560px;
+  background: #ffffff;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.the-dk h2 {
+  text-align: center;
+  color: #c2410c;
+  margin-bottom: 24px;
+  font-size: 24px;
+}
+
+/* --- Nhóm trường --- */
+.nhom {
+  margin-bottom: 18px;
+}
+
+.nhom label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.nhom input {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 15px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+/* Trạng thái lỗi */
+.nhom input.loi {
+  border-color: #dc2626;
+  background: #fef2f2;
+}
+
+/* Trạng thái hợp lệ */
+.nhom input.ok {
+  border-color: #16a34a;
+  background: #ffffff;
+}
+
+/* Thông báo dưới ô */
+.tb {
+  font-size: 13px;
+  margin-top: 4px;
+  min-height: 18px;
+}
+
+.tb.loi {
+  color: #dc2626;
+}
+
+.tb.ok {
+  color: #16a34a;
+}
+
+/* --- Nút đăng ký --- */
+.btn-dk {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  background: #ea580c;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.btn-dk:hover {
+  background: #c2410c;
+}

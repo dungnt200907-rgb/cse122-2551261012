@@ -1,0 +1,53 @@
+/* === Bài 13: Đồng hồ số điện tử === */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #1a1a2e;
+  font-family: Arial, sans-serif;
+  color: #fff;
+}
+
+h2 {
+  font-size: 22px;
+  margin-bottom: 24px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #0f0;
+}
+
+.dong-ho {
+  background: #000000;
+  padding: 20px 30px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  box-shadow: 0 0 30px rgba(0, 255, 0, 0.3);
+}
+
+.dong-ho img {
+  width: 60px;
+  height: 100px;
+}
+
+.dong-ho img.haicham {
+  width: 30px;
+  height: 100px;
+}
+
+.chao {
+  margin-top: 20px;
+  font-size: 18px;
+  font-style: italic;
+  color: #aaa;
+}

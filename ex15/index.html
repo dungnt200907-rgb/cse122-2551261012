@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 15 – Máy tính bỏ túi đơn giản</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="may-tinh">
+    <div class="man-hinh" id="man-hinh">0</div>
+    <div class="ban-phim">
+      <button class="nut nut-chuc-nang" onclick="xoaHet()">C</button>
+      <button class="nut nut-chuc-nang" onclick="xoaMot()">⌫</button>
+      <button class="nut nut-chuc-nang" onclick="them('%')">%</button>
+      <button class="nut nut-phep-tinh" onclick="them('/')">÷</button>
+
+      <button class="nut" onclick="them('7')">7</button>
+      <button class="nut" onclick="them('8')">8</button>
+      <button class="nut" onclick="them('9')">9</button>
+      <button class="nut nut-phep-tinh" onclick="them('*')">×</button>
+
+      <button class="nut" onclick="them('4')">4</button>
+      <button class="nut" onclick="them('5')">5</button>
+      <button class="nut" onclick="them('6')">6</button>
+      <button class="nut nut-phep-tinh" onclick="them('-')">−</button>
+
+      <button class="nut" onclick="them('1')">1</button>
+      <button class="nut" onclick="them('2')">2</button>
+      <button class="nut" onclick="them('3')">3</button>
+      <button class="nut nut-phep-tinh" onclick="them('+')">+</button>
+
+      <button class="nut nut-so-khong" onclick="them('0')">0</button>
+      <button class="nut" onclick="them('.')">.</button>
+      <button class="nut nut-bang" onclick="tinhKetQua()">=</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

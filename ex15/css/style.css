@@ -1,0 +1,101 @@
+/* === Bài 15: Máy tính bỏ túi === */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e8eaf6;
+  font-family: Arial, sans-serif;
+}
+
+.may-tinh {
+  width: 320px;
+  background: #111827;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  padding: 20px;
+}
+
+/* --- Màn hình --- */
+.man-hinh {
+  background: #1e293b;
+  color: #fff;
+  font-size: 36px;
+  text-align: right;
+  padding: 18px 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  min-height: 70px;
+  word-break: break-all;
+  line-height: 1.2;
+}
+
+/* --- Bàn phím lưới 4 cột --- */
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* --- Nút chung --- */
+.nut {
+  padding: 18px 0;
+  font-size: 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #374151;
+  color: #fff;
+  transition: background 0.15s;
+}
+
+.nut:hover {
+  background: #4b5563;
+}
+
+.nut:active {
+  background: #6b7280;
+}
+
+/* Nút số 0 chiếm 2 cột */
+.nut-so-khong {
+  grid-column: span 2;
+}
+
+/* Nút chức năng (C, ⌫, %) */
+.nut-chuc-nang {
+  background: #64748b;
+  color: #fff;
+}
+
+.nut-chuc-nang:hover {
+  background: #94a3b8;
+}
+
+/* Nút phép tính (+, -, ×, ÷) */
+.nut-phep-tinh {
+  background: #f59e0b;
+  color: #fff;
+}
+
+.nut-phep-tinh:hover {
+  background: #fbbf24;
+}
+
+/* Nút bằng (=) */
+.nut-bang {
+  background: #10b981;
+  color: #fff;
+}
+
+.nut-bang:hover {
+  background: #34d399;
+}

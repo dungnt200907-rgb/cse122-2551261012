@@ -1,0 +1,138 @@
+/* === Bài 16: To-do List === */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+  background: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+.ung-dung {
+  width: 600px;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Header --- */
+header {
+  background: #6d28d9;
+  color: #ffffff;
+  padding: 18px 24px;
+}
+
+header h1 {
+  font-size: 22px;
+}
+
+header p {
+  font-size: 13px;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+/* --- Thanh nhập liệu --- */
+.thanh-nhap {
+  display: flex;
+  padding: 16px 24px;
+  gap: 10px;
+}
+
+.thanh-nhap input {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 15px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+}
+
+.thanh-nhap input:focus {
+  border-color: #6d28d9;
+}
+
+.thanh-nhap button {
+  background: #6d28d9;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.thanh-nhap button:hover {
+  background: #5b21b6;
+}
+
+/* --- Danh sách --- */
+.danh-sach {
+  list-style: none;
+  padding: 0 24px;
+}
+
+.danh-sach li {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px dashed #ede9fe;
+  gap: 10px;
+}
+
+.danh-sach li .o-kiem {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #6d28d9;
+}
+
+.danh-sach li .ten-viec {
+  flex: 1;
+  font-size: 15px;
+}
+
+.danh-sach li.done {
+  background: #f5f3ff;
+}
+
+.danh-sach li.done .o-kiem {
+  /* checkbox tự đổi trạng thái */
+}
+
+.danh-sach li.done .ten-viec {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.danh-sach li .btn-xoa {
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.danh-sach li .btn-xoa:hover {
+  background: #dc2626;
+}
+
+/* --- Bộ đếm --- */
+.bo-dem {
+  padding: 14px 24px;
+  font-size: 14px;
+  color: #666;
+  border-top: 1px solid #eee;
+}

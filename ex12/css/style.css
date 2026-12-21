@@ -1,0 +1,115 @@
+/* === Bài 12: In lịch tờ theo Ngày – Tháng – Năm === */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("../images/Nen.gif") center / cover no-repeat;
+  font-family: Arial, sans-serif;
+}
+
+.khung-bai {
+  width: 420px;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  padding: 30px 24px;
+  text-align: center;
+}
+
+/* --- Tờ lịch bloc --- */
+.to-lich {
+  border: 1px solid #ccc;
+  background: #ffffff;
+  padding: 16px 12px;
+  margin-bottom: 16px;
+}
+
+.nam {
+  color: #C62828;
+  font-size: 14px;
+}
+
+.thang {
+  color: #1565C0;
+  font-size: 18px;
+  margin-top: 4px;
+}
+
+.ngay {
+  color: #C62828;
+  font-size: 52px;
+  font-weight: bold;
+  line-height: 1.1;
+  margin-top: 4px;
+}
+
+.thu {
+  color: #1565C0;
+  font-size: 18px;
+  margin-top: 4px;
+}
+
+/* --- Lời chào --- */
+.chao {
+  color: #C62828;
+  font-style: italic;
+  font-size: 17px;
+  margin: 14px 0;
+}
+
+/* --- Biểu mẫu nhập --- */
+.bieu-mau {
+  border: 2px solid #1565C0;
+  border-radius: 8px;
+  padding: 14px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+.nhom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.nhom label {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.nhom input {
+  width: 72px;
+  padding: 6px 4px;
+  text-align: center;
+  font-size: 16px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+#btn-in {
+  background: #37474F;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+#btn-in:hover {
+  background: #263238;
+}
