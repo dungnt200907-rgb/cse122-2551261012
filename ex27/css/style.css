@@ -1,0 +1,34 @@
+/* Bài 27 – Danh lam thắng cảnh (Bootstrap 6)
+   CSS của Bootstrap 6 nằm trong @layer nên các quy tắc dưới đây luôn được ưu tiên. */
+
+/* Ảnh thẻ cao cố định 175px, cắt vừa khung, không méo tỉ lệ */
+.card-img-top {
+  height: 175px;
+  object-fit: cover;
+}
+
+/* Thẻ nhấc nhẹ khi rê chuột để người dùng biết có thể tương tác */
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12);
+}
+
+/* Giới hạn bề rộng hộp thoại trên màn hình lớn */
+#md {
+  max-width: 32rem;
+}
+
+/* Tôn trọng người dùng muốn giảm chuyển động */
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+
+  .card:hover {
+    transform: none;
+  }
+}
