@@ -1,0 +1,24 @@
+/* Bài 29 – Bảng kết quả học tập & Phân trang (Bootstrap 6) */
+
+/* Khoảng cách trên/dưới trang và giới hạn bề rộng khung bảng */
+main.container {
+  max-width: 960px;
+  padding-block: 2rem;
+}
+
+/* Giữ mỗi ô trên một dòng: trên điện thoại bảng cuộn ngang
+   trong .table-responsive thay vì bẻ chữ làm vỡ hàng */
+.table th,
+.table td {
+  white-space: nowrap;
+}
+
+/* Cột Điểm TB dùng chữ số cùng bề rộng để các con số thẳng hàng, dễ so sánh */
+.table td:nth-child(5) {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Con trỏ bàn tay cho các mục phân trang còn bấm được */
+.page-item:not(.disabled) .page-link {
+  cursor: pointer;
+}
