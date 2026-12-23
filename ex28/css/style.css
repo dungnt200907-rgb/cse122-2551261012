@@ -1,0 +1,19 @@
+/* Bài 28 – Trình chiếu ảnh Carousel & Tabs (Bootstrap 6) */
+
+/* Giới hạn bề rộng nội dung để ảnh trình chiếu không quá rộng */
+.container {
+  max-width: 900px;
+}
+
+/* Ảnh trình chiếu cao 360px, cắt vừa khung, không méo */
+.carousel-item img {
+  height: 360px;
+  object-fit: cover;
+}
+
+/* Màn hình điện thoại: ảnh thấp hơn để chú thích và nút vẫn vừa khung */
+@media (max-width: 575.98px) {
+  .carousel-item img {
+    height: 240px;
+  }
+}
