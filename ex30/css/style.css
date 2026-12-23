@@ -1,0 +1,31 @@
+/* Bài 30 – Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6)
+   CSS của Bootstrap 6 nằm trong @layer nên các quy tắc dưới đây
+   luôn thắng tiện ích mà không cần !important. */
+
+/* Thanh bên rộng cố định 230px, cột main.col chiếm phần còn lại */
+.sidebar {
+  width: 230px;
+}
+
+/* Thanh tiến độ mảnh 6px, cách con số phía trên một khoảng */
+.progress {
+  --bs-progress-height: 6px;
+  margin-top: 0.75rem;
+}
+
+/* Mục menu chưa chọn sáng rõ hơn khi rê chuột */
+.sidebar .nav-link:not(.active):hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Màn hình nhỏ hơn 768px: thanh bên trải hết chiều ngang và nằm trên nội dung */
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
+}
+
+/* Chừa khoảng giữa tên chương và huy hiệu khi màn hình hẹp */
+.list-group-item {
+  gap: 0.75rem;
+}
